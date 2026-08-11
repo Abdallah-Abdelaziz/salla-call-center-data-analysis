@@ -1,8 +1,8 @@
 # 📞 Salla Call Center Performance Dashboard
 
 An interactive Power BI dashboard designed to monitor, track, and analyze key performance metrics for Salla's call center operations across various projects and months.
+https://github.com/Abdallah-Abdelaziz/salla-call-center-data-analysis/blob/main/sallah2.png
 
-![Dashboard Preview](your-image-link-here.png)
 
 ## 📌 Project Overview
 This project focuses on evaluating call center efficiency, agent performance, and service speed. By transforming raw operational data into actionable visual insights, management can easily identify bottlenecks and track operational excellence.
