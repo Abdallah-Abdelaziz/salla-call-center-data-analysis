@@ -37,14 +37,5 @@ Abandonment Rate = DIVIDE([Abandoned Calls], [Total Calls Offered], 0)
 // Average Speed of Answer (ASA)
 ASA = DIVIDE([Total Waiting Time], [Total Answered Calls], 0)
 
-## 📊 Dashboard Preview
-1
-![salla-call-center-data-analysis](sallah1.png)
-
-2
-![salla-call-center-data-analysis](sallah2.png)
-
-3
-![salla-call-center-data-analysis](sallah3.png)
 
 👤 Author​Abdallah Abdelaziz Data Analyst www.linkedin.com/in/abdallah-abdelaziz-5b3b3b240
