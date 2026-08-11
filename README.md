@@ -12,6 +12,16 @@ This project focuses on evaluating call center efficiency, agent performance, an
 - **Abandonment Rate (1.3%):** Ratio of disconnected calls prior to agent pickup.
 - **ASA - Average Speed of Answer (9.22s):** Average waiting time before call setup.
 
+- ## 📊 Dashboard Preview
+1
+![salla-call-center-data-analysis](sallah1.png)
+
+2
+![salla-call-center-data-analysis](sallah2.png)
+
+3
+![salla-call-center-data-analysis](sallah3.png)
+
 
 ## 📐 Main DAX Formulas Applied
 ```dax
@@ -29,12 +39,12 @@ ASA = DIVIDE([Total Waiting Time], [Total Answered Calls], 0)
 
 ## 📊 Dashboard Preview
 1
-https://github.com/Abdallah-Abdelaziz/salla-call-center-data-analysis/blob/main/sallah1.png
+![salla-call-center-data-analysis](sallah1.png)
 
 2
-https://github.com/Abdallah-Abdelaziz/salla-call-center-data-analysis/blob/main/sallah2.png
+![salla-call-center-data-analysis](sallah2.png)
 
 3
-https://github.com/Abdallah-Abdelaziz/salla-call-center-data-analysis/blob/main/sallah3.png
+![salla-call-center-data-analysis](sallah3.png)
 
 👤 Author​Abdallah Abdelaziz Data Analyst www.linkedin.com/in/abdallah-abdelaziz-5b3b3b240
